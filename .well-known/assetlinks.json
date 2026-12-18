@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gile.app.kidtimeline",
+      "sha256_cert_fingerprints": [
+        "B9:E9:C6:DD:32:8D:B3:85:C2:D1:57:FB:D2:9E:DC:A8:84:4C:0C:06:F5:0F:80:B4:B0:B7:4D:D8:CF:4C:65:05"
+      ]
+    }
+  }
+]
